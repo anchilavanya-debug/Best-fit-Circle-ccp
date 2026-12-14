@@ -1,65 +1,81 @@
-# Interactive Best-Fit Circle — Browser Demo
 
-## Live Project
 
-After publishing this folder with GitHub Pages, add the deployed URL here.
+# ◉ CircleLab — Interactive Best-Fit Circle
 
-## Project Overview
+> **Pick the points. Fit the curve. See the geometry come together.**
 
-This browser-based visualization demonstrates the best-fit circle task using a 20 by 20 grid. Users select grid points, calculate a circle that best represents the selected points, and reset the grid.
+CircleLab is a small interactive graphics project that turns a collection of selected points into a visual best-fit circle. It provides a 20 × 20 point grid where users can choose data points, calculate a circle that represents them, and reset the workspace for another experiment.
 
-## Assessment Features Demonstrated
+🌐 **Live application:** https://anchilavanya-debug.github.io/Best-fit-Circle-ccp/  
+💻 **Source repository:** https://github.com/anchilavanya-debug/Best-fit-Circle-ccp
 
-- A 20 by 20 grid containing 400 points.
-- All points begin in gray.
-- Clicking a grid point toggles it between gray and blue.
-- Pressing G calculates and displays the best-fit circle.
-- Pressing C clears the selected points and removes the fitted circle.
+---
 
-## How to Use
+## ✨ What can you do with CircleLab?
 
-1. Open the web application.
-2. Select points by clicking them. Selected points turn blue.
-3. Click a selected point again to return it to gray.
-4. Select at least three points, preferably distributed around a circular shape.
-5. Press G or select the Fit circle button.
-6. The best-fit circle, its centre, and its radius are displayed.
-7. Press C or select Clear to restore all 400 points to gray.
+- **Explore a 20 × 20 grid:** Start with 400 points in their unselected state.
+- **Build your own dataset:** Click individual points to select them; selected points turn blue.
+- **Undo a selection:** Click a blue point again to return it to gray.
+- **Fit a circle:** Use the **Fit Circle (G)** button or press `G` to calculate and display the best-fit circle for the selected points.
+- **Start fresh:** Use **Clear (C)** or press `C` to remove the selection and fitted circle.
+- **Inspect the result:** View the selected-point count, circle centre, and radius in the result summary.
 
-## Fitting Method
+## 🕹️ Quick start
 
-The browser demo uses an algebraic least-squares estimate as the initial circle and then applies Gauss-Newton refinement to reduce geometric radial error. The 3 by 3 linear systems are solved with Gaussian elimination and partial pivoting.
+1. Open the [CircleLab live application](https://anchilavanya-debug.github.io/Best-fit-Circle-ccp/).
+2. Click several points on the grid. Choose points that roughly trace a circular shape for an easy first experiment.
+3. Check that the selected points change from gray to blue.
+4. Select **Fit Circle (G)** or press `G`.
+5. Observe the fitted circle and the displayed centre and radius.
+6. Select **Clear (C)** or press `C` to reset the grid and try a different set of points.
 
-## Technology
+**Tip:** For a meaningful circle fit, select at least three points that are not all on the same straight line. A spread of points around a circular shape usually makes the result easier to interpret.
 
-- HTML5
-- CSS3
-- JavaScript
-- HTML Canvas
+## 🧭 How the interaction works
 
-## Run Locally
+| User action | Application response |
+| --- | --- |
+| Click an unselected grid point | The point becomes blue and is added to the selection |
+| Click a selected grid point | The point returns to gray and is removed from the selection |
+| Press `G` / click **Fit Circle** | Calculates and displays the best-fit circle |
+| Press `C` / click **Clear** | Clears the selected points and removes the fitted result |
 
-Download or clone the repository and open `index.html` in a modern web browser. No package installation or backend server is required.
+## 🧮 The idea behind circle fitting
 
-## Publish with GitHub Pages
+Each selected point contributes to the shape that the application is trying to represent. The fitting step calculates a circle that best represents the selected set of points, rather than requiring the user to draw a perfect circle manually. The result is visualized over the same grid so that the selected data and fitted circle can be compared directly.
 
-1. Upload `index.html`, `style.css`, and `script.js` to the root of a GitHub repository.
-2. Open the repository's Settings page.
-3. Select Pages from the left sidebar.
-4. Under Build and deployment, choose Deploy from a branch.
-5. Select the `main` branch and the `/(root)` folder, then save.
-6. Wait for GitHub Pages to publish the site. The URL will appear in the Pages section.
+The project presents the result as a **least-squares circle fit**. In a least-squares approach, the fitting process seeks parameters that reduce the overall fitting error across the selected data points.
 
-## Important Language Note
-
-This folder is a browser implementation written in JavaScript so it can run as a static website on GitHub Pages. It is a companion demonstration of the same interaction and fitting workflow; it is not the native C++ implementation. If the assessment requires the submitted solution itself to be C++, submit the C++ source project separately and use this web version only as an optional visual demo.
-
-## Project Structure
+## 🗂️ Project structure
 
 ```text
-best-fit-circle-browser-demo/
-  index.html
-  style.css
-  script.js
-  README.md
+Best-fit-Circle-ccp/
+├── index.html    # Page structure and application controls
+├── style.css     # Layout, colors, and visual styling
+├── script.js     # Grid interaction and circle-fitting behavior
+└── README.md     # Project documentation
 ```
+
+## 🧰 Built with
+
+- **HTML** — structures the application interface.
+- **CSS** — styles the grid, controls, and result information.
+- **JavaScript** — manages point selection, keyboard shortcuts, and circle-fitting interaction.
+- **GitHub Pages** — hosts the browser-based application.
+
+## 🌱 Ideas for future improvements
+
+- Add a best-fit ellipse mode.
+- Let users export the selected points and fitted-circle measurements.
+- Add sample datasets for quick experiments.
+- Show a visual indication when too few points are selected for a reliable fit.
+
+## 📌 Assessment note
+
+This repository contains the **browser-based implementation** built with HTML, CSS, and JavaScript. If an assessment requires the solution to be written in **C++**, this web version should be treated as an interactive demonstration, not as a substitute for the required C++ source-code submission. Include the C++ implementation separately if C++ is mandatory.
+
+---
+
+Made as a hands-on exploration of interactive graphics and geometric fitting.
+
+
