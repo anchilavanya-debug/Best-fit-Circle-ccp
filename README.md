@@ -70,9 +70,7 @@ Best-fit-Circle-ccp/
 - Add sample datasets for quick experiments.
 - Show a visual indication when too few points are selected for a reliable fit.
 
-## 📌 Assessment note
 
-This repository contains the **browser-based implementation** built with HTML, CSS, and JavaScript. If an assessment requires the solution to be written in **C++**, this web version should be treated as an interactive demonstration, not as a substitute for the required C++ source-code submission. Include the C++ implementation separately if C++ is mandatory.
 
 ---
 
