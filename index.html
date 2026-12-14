@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive 20 by 20 grid for selecting points and calculating a least-squares best-fit circle.">
+  <title>Interactive Best-Fit Circle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">COMPUTER GRAPHICS · PROBLEM 2</p>
+      <h1>Interactive Best-Fit Circle</h1>
+      <p class="intro">Select points on the grid and see the circle that best represents them.</p>
+    </header>
+
+    <section class="panel">
+      <div class="instructions">
+        <div>
+          <h2>How to use</h2>
+          <p>Click grid points to select or deselect them. Press <kbd>G</kbd> to fit a circle and <kbd>C</kbd> to clear.</p>
+        </div>
+        <div class="actions">
+          <button id="fitBtn" class="primary" type="button">Fit circle (G)</button>
+          <button id="clearBtn" class="secondary" type="button">Clear (C)</button>
+        </div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="gridCanvas" aria-label="Interactive twenty by twenty point grid"></canvas>
+      </div>
+
+      <div class="result-row">
+        <div class="stat"><span class="label">Selected points</span><strong id="pointCount">0</strong></div>
+        <div class="stat"><span class="label">Circle centre</span><strong id="centreValue">—</strong></div>
+        <div class="stat"><span class="label">Radius</span><strong id="radiusValue">—</strong></div>
+      </div>
+      <p id="status" class="status" role="status">Select at least three points to calculate a best-fit circle.</p>
+      <div class="legend">
+        <span><i class="dot gray"></i> Unselected point</span>
+        <span><i class="dot blue"></i> Selected point</span>
+        <span><i class="line"></i> Best-fit circle</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>Interactive visualization of least-squares circle fitting on a 20 × 20 grid.</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
