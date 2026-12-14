@@ -63,12 +63,7 @@ Best-fit-Circle-ccp/
 - **JavaScript** — manages point selection, keyboard shortcuts, and circle-fitting interaction.
 - **GitHub Pages** — hosts the browser-based application.
 
-## 🌱 Ideas for future improvements
 
-- Add a best-fit ellipse mode.
-- Let users export the selected points and fitted-circle measurements.
-- Add sample datasets for quick experiments.
-- Show a visual indication when too few points are selected for a reliable fit.
 
 
 
